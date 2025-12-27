@@ -1,0 +1,8 @@
+langgraph
+langchain
+langchain-mistralai
+langchain-google-genai
+streamlit 
+python-dotenv
+transformers
+torch
